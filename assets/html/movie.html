@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieHub | Discover Movies</title>
+    <link rel="stylesheet" href="/assets/css/movie.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2 class="logo">Movie<span>Hub</span></h2>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+
+        <a href="#" class="login-btn">Sign In</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Favorite Movie</h1>
+            <p>
+                Explore thousands of movies, trending shows
+                and timeless classics.
+            </p>
+
+            <!-- Search Bar -->
+<form class="search-bar" id="searchForm">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search for movies..."
+        required
+    >
+    <button type="submit">Search</button>
+</form>
+
+<!-- Movies Section -->
+<section class="movies-section">
+    <h2 id="sectionTitle">Trending Movies</h2>
+
+    <div class="movie-container" id="movieContainer">
+        <!-- Movies will be displayed here by JavaScript -->
+    </div>
+
+    <p id="message"></p>
+</section>
+            
+
+    <!-- Footer -->
+    <footer>
+        <h2>MovieHub</h2>
+        <p>Discover. Explore. Enjoy.</p>
+        <p>&copy; 2026 MovieHub. All rights reserved.</p>
+    </footer>
+ <script src="/assets/js/movieApi.js"></script>
+</body>
+</html>
